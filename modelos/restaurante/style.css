@@ -1,0 +1,283 @@
+/* Reset e Configurações Globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #2c2c2c;
+  line-height: 1.6;
+  background-color: #fcfbfa;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.bg-alt {
+  background-color: #f4efe9;
+}
+
+/* Tipografia e Títulos */
+h1, h2, h3 {
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #e8d0b5;
+  color: #5c3a21;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+/* Header */
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #eee;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #c85a32;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #4a4a4a;
+  font-weight: 500;
+}
+
+/* Botões */
+.btn-primary {
+  background-color: #c85a32;
+  color: #ffffff !important;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background-color: #a74623;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: #ffffff !important;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1eb954;
+}
+
+.btn-highlight {
+  background-color: #25d366;
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.btn-large {
+  padding: 16px 32px;
+  font-size: 1.1rem;
+}
+
+/* Hero Section */
+.hero {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: 1.15rem;
+  color: #555;
+  margin: 20px 0 30px 0;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Grid do Cardápio */
+.grid-cardapio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card-prato {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.card-prato img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-prato-body {
+  padding: 20px;
+}
+
+.prato-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.prato-header h3 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.preco {
+  font-weight: 700;
+  color: #c85a32;
+  font-size: 1.1rem;
+}
+
+.card-prato-body p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Seção Sobre */
+.grid-two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Informações */
+.grid-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.info-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #eaeaea;
+}
+
+/* CTA Section */
+.cta-section {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 70px 0;
+}
+
+.cta-section h2 {
+  color: #ffffff;
+}
+
+.cta-section p {
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+/* Rodapé */
+.footer {
+  padding: 25px 0;
+  background-color: #111;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Responsividade básica para telas menores */
+@media (max-width: 768px) {
+  .hero-content, .grid-two-columns {
+    grid-template-columns: 1fr;
+  }
+  .hero-text h1 {
+    font-size: 2.1rem;
+  }
+  .nav {
+    display: none; /* Em projetos completos podemos adicionar um menu hambúrguer */
+  }
+}   

@@ -1,0 +1,307 @@
+/* Reset Básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #334155;
+  line-height: 1.6;
+  background-color: #f8fafc;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.bg-alt {
+  background-color: #f1f5f9;
+}
+
+/* Tipografia */
+h1, h2, h3, h4 {
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+/* Header */
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #0284c7;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
+}
+
+/* Botões */
+.btn-primary {
+  background-color: #0284c7;
+  color: #ffffff !important;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #0369a1;
+}
+
+.btn-outline {
+  border: 1px solid #0284c7;
+  color: #0284c7;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  background-color: #e0f2fe;
+}
+
+.btn-highlight {
+  background-color: #0284c7;
+  color: #ffffff !important;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.btn-large {
+  padding: 16px 32px;
+  font-size: 1.1rem;
+}
+
+/* Hero Section */
+.hero {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: 1.15rem;
+  color: #64748b;
+  margin: 20px 0 30px 0;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Grid de Serviços */
+.grid-servicos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.card-servico {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.icone {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.card-servico h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card-servico p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* Grid da Equipe */
+.grid-equipe {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+.card-membro {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.card-membro img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.card-membro-body {
+  padding: 20px;
+}
+
+.cargo {
+  display: block;
+  color: #0284c7;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card-membro-body p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* Diferenciais */
+.grid-diferenciais {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.diferencial-item {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 4px solid #0284c7;
+  border-top: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.numero {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0284c7;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* CTA Section */
+.cta-section {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 70px 0;
+}
+
+.cta-section h2 {
+  color: #ffffff;
+}
+
+.cta-section p {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.info-endereco {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* Rodapé */
+.footer {
+  padding: 25px 0;
+  background-color: #020617;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+  .hero-text h1 {
+    font-size: 2.1rem;
+  }
+  .nav {
+    display: none;
+  }
+}   
